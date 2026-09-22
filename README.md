@@ -29,29 +29,6 @@
 
 ---
 
-## 🌐 POLYGLOT MISSION · 多语言技术宣言
-
-<p align="center">
-  <img src="./assets/rainbow-chibi.gif" width="86" alt="彩色角色动图" />
-  <img src="./assets/mascot.gif" width="86" alt="眨眼角色动图" />
-  <img src="./assets/excited-clap.gif" width="86" alt="拍手角色动图" />
-  <img src="./assets/portrait-laugh.webp" width="86" alt="笑脸角色贴纸" />
-</p>
-
-🇨🇳 **中文** — 构建能够感知世界、理解目标、安全行动、持续学习并解释决策的可验证智能系统。
-
-🇺🇸 **English** — Build verifiable intelligent systems that perceive the world, understand goals, act safely, learn continuously, and explain their decisions.
-
-🇯🇵 **日本語** — 世界を認識し、目標を理解し、安全に行動し、継続的に学習し、判断を説明できる検証可能な知能システムを構築する。
-
-🇰🇷 **한국어** — 세상을 인식하고, 목표를 이해하며, 안전하게 행동하고, 지속적으로 학습하며, 결정을 설명할 수 있는 검증 가능한 지능형 시스템을 구축합니다.
-
-🇩🇪 **Deutsch** — Verifizierbare intelligente Systeme bauen, die ihre Umwelt wahrnehmen, Ziele verstehen, sicher handeln, kontinuierlich lernen und Entscheidungen erklären.
-
-🇫🇷 **Français** — Construire des systèmes intelligents vérifiables capables de percevoir le monde, de comprendre les objectifs, d’agir en sécurité, d’apprendre en continu et d’expliquer leurs décisions.
-
----
-
 ## 🛰️ CURRENT IDENTITY · 当前真实主线
 
 我目前把主要精力放在**空中具身智能无人机**项目上，关注从传感器输入、定位到规划器输出的真机链路是否可靠。
@@ -93,6 +70,29 @@
 
 ---
 
+## 🌐 POLYGLOT MISSION · 多语言技术宣言
+
+<p align="center">
+  <img src="./assets/rainbow-chibi.gif" width="86" alt="彩色角色动图" />
+  <img src="./assets/mascot.gif" width="86" alt="眨眼角色动图" />
+  <img src="./assets/excited-clap.gif" width="86" alt="拍手角色动图" />
+  <img src="./assets/portrait-laugh.webp" width="86" alt="笑脸角色贴纸" />
+</p>
+
+🇨🇳 **中文** — 构建能够感知世界、理解目标、安全行动、持续学习并解释决策的可验证智能系统。
+
+🇺🇸 **English** — Build verifiable intelligent systems that perceive the world, understand goals, act safely, learn continuously, and explain their decisions.
+
+🇯🇵 **日本語** — 世界を認識し、目標を理解し、安全に行動し、継続的に学習し、判断を説明できる検証可能な知能システムを構築する。
+
+🇰🇷 **한국어** — 세상을 인식하고, 목표를 이해하며, 안전하게 행동하고, 지속적으로 학습하며, 결정을 설명할 수 있는 검증 가능한 지능형 시스템을 구축합니다.
+
+🇩🇪 **Deutsch** — Verifizierbare intelligente Systeme bauen, die ihre Umwelt wahrnehmen, Ziele verstehen, sicher handeln, kontinuierlich lernen und Entscheidungen erklären.
+
+🇫🇷 **Français** — Construire des systèmes intelligents vérifiables capables de percevoir le monde, de comprendre les objectifs, d’agir en sécurité, d’apprendre en continu et d’expliquer leurs décisions.
+
+---
+
 ## 🧠 SYSTEM UNIVERSE · 专业系统架构
 
 <p align="center">
@@ -101,7 +101,8 @@
 
 这张架构图不是“已经全部掌握”的技能墙，而是一套未来工程系统的目标形态：物理世界从电力电子、传感器、嵌入式计算和机器人平台进入感知 / 状态 / 规划核心；数字世界提供 Agent、服务网格、数据流、交互和安全保障；整个系统必须穿过仿真、SIL、HIL、台架、受控实地与真实任务六道验证门。
 
-### VISION STACK / 未来技术矩阵
+<details>
+<summary><strong>VISION STACK · 展开未来技术矩阵</strong></summary>
 
 **Robotics & Simulation**
 
@@ -120,7 +121,7 @@
   <img src="https://img.shields.io/badge/Zephyr-6B46C1?style=for-the-badge&logo=zephyrproject&logoColor=white" alt="Zephyr" />
   <img src="https://img.shields.io/badge/ESP--IDF-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP-IDF" />
   <img src="https://img.shields.io/badge/FPGA-9333EA?style=for-the-badge" alt="FPGA" />
-  <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&riscv&logoColor=white" alt="RISC-V" />
+  <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V" />
   <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" alt="KiCad" />
   <img src="https://img.shields.io/badge/Power_Electronics-F59E0B?style=for-the-badge" alt="Power Electronics" />
 </p>
@@ -170,7 +171,17 @@
   <img src="https://img.shields.io/badge/Sigstore-4C7CF3?style=for-the-badge" alt="Sigstore" />
 </p>
 
+
+</details>
+
 <p align="center"><img src="./assets/pixel-sense.svg" width="100%" alt="像素无人机感知流水线动画" /></p>
+
+## 🧭 VISION ROADMAP · 16 个未来实验室
+
+这些是学习与工程路线，只有实际开工并附上可验证成果后才会移入当前项目。
+
+<details>
+<summary><strong>展开 16 个实验室的目标、架构与验证标准</strong></summary>
 
 ## 🛰️ ROADMAP A · EMBODIED INTELLIGENCE / 具身智能
 
@@ -412,6 +423,9 @@
 
 ---
 
+
+</details>
+
 ## 📐 ROADMAP DELIVERY STANDARD · 未来项目交付标准
 
 每个未来实验室都不以“仓库建好”作为完成，而采用同一套工程门禁：
@@ -438,6 +452,9 @@
 ## 🎭 ENGINEERING MEME RUNTIME · 表情包驱动的工程状态机
 
 这些素材不再塞进一个孤立仓库，而是分别对应真实工程流程中的心理状态、风险提示与团队暗号。
+
+<details>
+<summary><strong>展开工程状态表情包与场景说明</strong></summary>
 
 ### STATE 00 · 需求澄清：先确认到底要解决什么
 
@@ -547,6 +564,9 @@
 </p>
 
 ---
+
+
+</details>
 
 ## 🎨 OPEN-SOURCE DESIGN DNA · 开源设计基因
 

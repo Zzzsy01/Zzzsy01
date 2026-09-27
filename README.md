@@ -13,51 +13,43 @@
 <h1 align="center">⚡ Zzzsy01 // CYBERNETIC SYSTEMS LAB</h1>
 
 <p align="center">
-  <strong>FROM ELECTRONS TO INTELLIGENCE · FROM EDGE TO AUTONOMY</strong><br/>
-  <sub>真实硬件 × 机器人 × 智能体 × 电力电子 × 云原生 × 未来交互</sub>
+  <strong>BUILD · MEASURE · VERIFY</strong><br/>
+  <sub>空中机器人 · 嵌入式系统 · 可验证的智能系统</sub>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/NOW-UAV_%26_REAL_HARDWARE-16a34a?style=for-the-badge" alt="当前：无人机与真实硬件" />
-  <img src="https://img.shields.io/badge/VISION-16_SYSTEM_LABS-7c3aed?style=for-the-badge" alt="愿景：16 个系统实验室" />
-  <img src="https://img.shields.io/badge/ROADMAP-96%2B_WORK_PACKAGES-0891b2?style=for-the-badge" alt="路线图：96 项以上工作包" />
-  <img src="https://img.shields.io/badge/MODE-BUILD_%C2%B7_MEASURE_%C2%B7_VERIFY-e11d48?style=for-the-badge" alt="模式：构建、测量、验证" />
+  <img src="https://img.shields.io/badge/FOCUS-UAV_AUTONOMY-16a34a?style=for-the-badge" alt="当前重点：无人机自主系统" />
+  <img src="https://img.shields.io/badge/WORKFLOW-SIM_%E2%86%92_HARDWARE-0891b2?style=for-the-badge" alt="工作路径：仿真到真机" />
+  <img src="https://img.shields.io/badge/STATUS-IN_PROGRESS-7c3aed?style=for-the-badge" alt="项目进行中" />
 </p>
 
 > [!IMPORTANT]
-> `CURRENT / NOW` 是公开仓库可以验证的当前工作；`VISION / ROADMAP` 是未来系统设计，不代表已经完成、参与或拥有所引用的开源项目。
+> 下方的「近期公开项目」只描述仓库中能核实的内容。真机链路仍在测试准备阶段；集成代码和仿真脚手架也不代表已完成实飞验收。后面的 `VISION / ROADMAP` 是未来设计，不代表已经完成、参与或拥有所引用的开源项目。
 
 ---
 
-## 🛰️ CURRENT IDENTITY · 当前真实主线
+## 🛰️ NOW · 近期公开项目
 
-我目前把主要精力放在**空中具身智能无人机**项目上，关注从传感器输入、定位到规划器输出的真机链路是否可靠。
+我正在围绕**空中具身智能无人机**搭建从仿真、任务规划到真机联调的工程路径。重点是让传感器输入、定位 / odom、规划器输出和测试证据串成可检查的链路。
 
-- `C++` 是公开代码的主要语言；同时使用 `C`、`Python`、`CMake`、`Shell` 与 Linux 工具链。
-- 关注真实传感器、时间同步、坐标系、定位 / odom、规划器输入输出与安全边界。
-- 倾向把复杂系统拆成可观察、可复现、可回放、可验证的工程步骤。
-- 当前主页只把公开可核验内容写进 `CURRENT`；其它宏大方向统一进入 `VISION`。
-
-### 🚁 [SUPER_DRONE_TEAM](https://github.com/Zzzsy01/SUPER_DRONE_TEAM)
-
-<img align="right" src="./assets/cosmic-blue-cat.webp" width="112" alt="宇宙蓝猫贴纸" />
-
-面向空中具身智能无人机的协作仓库，基于 `HKU-MARS/SUPER` 整理，当前聚焦真机链路测试准备：
-
-- 检查 Jetson Orin NX 环境、基础依赖与可复现启动路径。
-- 观察 Livox Mid-360S 点云输入是否连续、时间戳是否合理。
-- 梳理定位 / odom 到规划器的输入链路及关键 ROS topic。
-- 验证规划器输出、RViz 可视化和日志反馈能否共同构成判断证据。
-- 在受控环境中逐步推进，不把仿真可运行直接等同于真机安全。
-
-[**进入项目 →**](https://github.com/Zzzsy01/SUPER_DRONE_TEAM) · [**中文协作入口 →**](https://github.com/Zzzsy01/SUPER_DRONE_TEAM/blob/main/README_TEAM_CN.md)
+| 项目 | 当前内容 | 阶段与入口 |
+| --- | --- | --- |
+| **[SUPER_DRONE_TEAM](https://github.com/Zzzsy01/SUPER_DRONE_TEAM)** | 面向队友的真机联调文档：Jetson Orin NX、Livox Mid-360S、定位 / odom、ROS topic、日志与安全检查。 | **真机链路测试准备** · [中文协作入口](https://github.com/Zzzsy01/SUPER_DRONE_TEAM/blob/main/README_TEAM_CN.md) |
+| **[SUPER_DRONE](https://github.com/Zzzsy01/SUPER_DRONE)** | 基于 [HKU-MARS/SUPER](https://github.com/hku-mars/SUPER) 的 ROS1 集成快照，增加航点任务层、配置和启动入口，衔接点云、里程计、规划目标与降落命令。 | **集成代码快照** · 仓库尚未附构建验证 |
+| **[gezogo-guosai](https://github.com/Zzzsy01/gezogo-guosai)** | PX4 SITL + Gazebo Classic + ROS1/MAVROS 的赛场仿真脚手架，包含参数化场地、随机布局生成和联调说明。 | **仿真脚手架** · [运行说明](https://github.com/Zzzsy01/gezogo-guosai/blob/main/gazebo_px4_nationals/docs/px4_gazebo_classic_runbook.md) |
 
 <p align="center">
-  <img src="./assets/sly-smile.gif" width="112" alt="微笑角色动图" />
-  <img src="./assets/blue-cat-coffee.webp" width="112" alt="喝咖啡蓝猫贴纸" />
+  <img src="./assets/cosmic-blue-cat.webp" width="104" alt="宇宙蓝猫贴纸" />
+  <img src="./assets/blue-cat-coffee.webp" width="104" alt="喝咖啡蓝猫贴纸" />
 </p>
 
-### CURRENT CORE / 当前核心工具
+### 🔬 当前工程方法
+
+- **先打通输入输出：** 检查点云、时间戳、坐标系、odom 和规划器 topic，再讨论自主任务表现。
+- **保留可复现证据：** 用命令、日志、topic 频率和 RViz 截图记录问题，让队友能复查同一条链路。
+- **按阶段推进：** 仿真、台架和受控真机分别验证；真实飞行结果只在完成实际测试后公布。
+
+### 🧰 CURRENT TOOLKIT · 当前工具
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=111827" alt="C" />
@@ -66,6 +58,8 @@
   <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
   <img src="https://img.shields.io/badge/ROS-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS" />
+  <img src="https://img.shields.io/badge/PX4-2B2B2B?style=for-the-badge&logo=px4&logoColor=white" alt="PX4" />
+  <img src="https://img.shields.io/badge/Gazebo-F58113?style=for-the-badge" alt="Gazebo" />
 </p>
 
 ---
@@ -587,7 +581,8 @@
 <p align="center">
   <a href="https://github.com/Zzzsy01"><img src="https://img.shields.io/badge/GitHub-@Zzzsy01-181717?style=for-the-badge&logo=github" alt="GitHub @Zzzsy01" /></a>
   <a href="https://github.com/Zzzsy01?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-PUBLIC_REPOSITORIES-06B6D4?style=for-the-badge&logo=github" alt="查看公开仓库" /></a>
-  <a href="https://github.com/Zzzsy01/SUPER_DRONE_TEAM"><img src="https://img.shields.io/badge/CURRENT-SUPER_DRONE_TEAM-7C3AED?style=for-the-badge&logo=github" alt="当前项目 SUPER_DRONE_TEAM" /></a>
+  <a href="https://github.com/Zzzsy01/SUPER_DRONE_TEAM"><img src="https://img.shields.io/badge/HARDWARE-SUPER_DRONE_TEAM-7C3AED?style=for-the-badge&logo=github" alt="真机联调项目 SUPER_DRONE_TEAM" /></a>
+  <a href="https://github.com/Zzzsy01/gezogo-guosai"><img src="https://img.shields.io/badge/SIMULATION-GAZEBO_%2B_PX4-0891B2?style=for-the-badge&logo=github" alt="仿真项目 gezogo-guosai" /></a>
 </p>
 
 <p align="center">

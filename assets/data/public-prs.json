@@ -1,0 +1,206 @@
+{
+  "user": "Zzzsy01",
+  "updated_at": "2026-09-30T05:20:03.282895+00:00",
+  "pull_requests": [
+    {
+      "number": 5,
+      "title": "Integrate SUPER planner validation, Gazebo obstacle course, and real-flight startup workflow",
+      "html_url": "https://github.com/kkkkkai-pro/SUPER_DRONE/pull/5",
+      "state": "open",
+      "merged": false,
+      "created_at": "2026-06-23T07:09:10Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "kkkkkai-pro/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/268881611?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 4,
+      "title": "Integrate SUPER planner validation, Gazebo obstacle course, and real-flight startup workflow",
+      "html_url": "https://github.com/kkkkkai-pro/SUPER_DRONE/pull/4",
+      "state": "closed",
+      "merged": false,
+      "created_at": "2026-06-22T15:22:12Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "kkkkkai-pro/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/268881611?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 5,
+      "title": "test: add Gazebo planning and obstacle course validation",
+      "html_url": "https://github.com/Zzzsy01/SUPER_DRONE/pull/5",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-06-22T11:04:10Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "Zzzsy01/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/186377870?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 3,
+      "title": "Dev/gazebo planning validation",
+      "html_url": "https://github.com/kkkkkai-pro/SUPER_DRONE/pull/3",
+      "state": "closed",
+      "merged": false,
+      "created_at": "2026-06-22T10:55:18Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "kkkkkai-pro/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/268881611?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 4,
+      "title": "test: add closed-loop competition sim validation",
+      "html_url": "https://github.com/Zzzsy01/SUPER_DRONE/pull/4",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-06-22T09:33:19Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "Zzzsy01/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/186377870?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 3,
+      "title": "test: add rosbag replay interface check",
+      "html_url": "https://github.com/Zzzsy01/SUPER_DRONE/pull/3",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-06-22T08:42:54Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "Zzzsy01/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/186377870?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 2,
+      "title": "Dev/rosbag replay test",
+      "html_url": "https://github.com/kkkkkai-pro/SUPER_DRONE/pull/2",
+      "state": "closed",
+      "merged": false,
+      "created_at": "2026-06-22T08:27:44Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "kkkkkai-pro/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/268881611?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 1,
+      "title": "Dev/offline interface check",
+      "html_url": "https://github.com/kkkkkai-pro/SUPER_DRONE/pull/1",
+      "state": "closed",
+      "merged": false,
+      "created_at": "2026-06-22T05:22:04Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "kkkkkai-pro/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/268881611?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 2,
+      "title": "docs: add Codex project instructions",
+      "html_url": "https://github.com/Zzzsy01/SUPER_DRONE/pull/2",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-06-22T04:27:22Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "Zzzsy01/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/186377870?v=4"
+          }
+        }
+      }
+    },
+    {
+      "number": 1,
+      "title": "Fix mission planner trigger type build error",
+      "html_url": "https://github.com/Zzzsy01/SUPER_DRONE/pull/1",
+      "state": "closed",
+      "merged": true,
+      "created_at": "2026-06-22T03:54:21Z",
+      "user": {
+        "login": "Zzzsy01"
+      },
+      "base": {
+        "repo": {
+          "full_name": "Zzzsy01/SUPER_DRONE",
+          "private": false,
+          "owner": {
+            "avatar_url": "https://avatars.githubusercontent.com/u/186377870?v=4"
+          }
+        }
+      }
+    }
+  ]
+}

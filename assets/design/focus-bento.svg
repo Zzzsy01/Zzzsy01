@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 264" width="840" height="264" role="img" aria-label="Focus Areas Bento Grid">
+  <defs>
+    <linearGradient id="bg-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2335"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="accent-purple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7aa2f7"/>
+    </linearGradient>
+    <linearGradient id="accent-blue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="accent-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9e64"/>
+      <stop offset="100%" stop-color="#e0af68"/>
+    </linearGradient>
+    <linearGradient id="accent-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9ece6a"/>
+      <stop offset="100%" stop-color="#73daca"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .kicker {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+    }
+    .title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      font-size: 16px;
+      font-weight: 700;
+      fill: #c0caf5;
+    }
+    .desc {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      font-size: 12.5px;
+      fill: #9aa5ce;
+    }
+    .tag {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 10.5px;
+      fill: #a9b1d6;
+    }
+  </style>
+
+  <!-- Card 1: Embedded & Control (Top Left) -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="411" height="123" rx="14" fill="url(#bg-card)" stroke="#2f3549" stroke-width="1"/>
+    <rect x="18" y="0.5" width="72" height="2.5" rx="1.25" fill="url(#accent-blue)"/>
+    <!-- Icon -->
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#7aa2f7" fill-opacity="0.12" stroke="#7aa2f7" stroke-opacity="0.3" stroke-width="1"/>
+    <rect x="30" y="30" width="12" height="12" rx="2" fill="none" stroke="#7aa2f7" stroke-width="1.6"/>
+    <path d="M33 26v4M39 26v4M33 42v4M39 42v4M26 33h4M26 39h4M42 33h4M42 39h4" stroke="#7aa2f7" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Text -->
+    <text x="64" y="31" class="kicker" fill="#7aa2f7">EMBEDDED &amp; CONTROL</text>
+    <text x="64" y="51" class="title">嵌入式测控与实时系统</text>
+    <text x="20" y="79" class="desc">外设驱动、高速采样、传感器链路与 FreeRTOS 实时任务调度。</text>
+    <!-- Pills -->
+    <rect x="20" y="92" width="60" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="50" y="105.5" text-anchor="middle" class="tag">STM32</text>
+    <rect x="88" y="92" width="76" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="126" y="105.5" text-anchor="middle" class="tag">FreeRTOS</text>
+    <rect x="172" y="92" width="54" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="199" y="105.5" text-anchor="middle" class="tag">C / C++</text>
+  </g>
+
+  <!-- Card 2: Robotics & UAV (Top Right) -->
+  <g transform="translate(428, 0)">
+    <rect x="0.5" y="0.5" width="411" height="123" rx="14" fill="url(#bg-card)" stroke="#2f3549" stroke-width="1"/>
+    <rect x="18" y="0.5" width="72" height="2.5" rx="1.25" fill="url(#accent-purple)"/>
+    <!-- Icon -->
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#bb9af7" fill-opacity="0.12" stroke="#bb9af7" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="36" cy="36" r="3" fill="none" stroke="#bb9af7" stroke-width="1.6"/>
+    <path d="M29 29l4.5 4.5M43 29l-4.5 4.5M29 43l4.5-4.5M43 43l-4.5-4.5" stroke="#bb9af7" stroke-width="1.5" stroke-linecap="round"/>
+    <circle cx="28" cy="28" r="2.2" fill="none" stroke="#bb9af7" stroke-width="1.4"/>
+    <circle cx="44" cy="28" r="2.2" fill="none" stroke="#bb9af7" stroke-width="1.4"/>
+    <circle cx="28" cy="44" r="2.2" fill="none" stroke="#bb9af7" stroke-width="1.4"/>
+    <circle cx="44" cy="44" r="2.2" fill="none" stroke="#bb9af7" stroke-width="1.4"/>
+    <!-- Text -->
+    <text x="64" y="31" class="kicker" fill="#bb9af7">ROBOTICS &amp; UAV</text>
+    <text x="64" y="51" class="title">无人机自主规划与仿真验证</text>
+    <text x="20" y="79" class="desc">ROS 链路集成、PX4 / Gazebo 闭环仿真与真机联调工作流。</text>
+    <!-- Pills -->
+    <rect x="20" y="92" width="46" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="43" y="105.5" text-anchor="middle" class="tag">ROS</text>
+    <rect x="74" y="92" width="64" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="106" y="105.5" text-anchor="middle" class="tag">Gazebo</text>
+    <rect x="146" y="92" width="72" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="182" y="105.5" text-anchor="middle" class="tag">PX4 SITL</text>
+  </g>
+
+  <!-- Card 3: Power Electronics (Bottom Left) -->
+  <g transform="translate(0, 140)">
+    <rect x="0.5" y="0.5" width="411" height="123" rx="14" fill="url(#bg-card)" stroke="#2f3549" stroke-width="1"/>
+    <rect x="18" y="0.5" width="72" height="2.5" rx="1.25" fill="url(#accent-amber)"/>
+    <!-- Icon -->
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#ff9e64" fill-opacity="0.12" stroke="#ff9e64" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M37 26l-7 11h6l-1 9 7-11h-6l1-9z" fill="none" stroke="#ff9e64" stroke-width="1.6" stroke-linejoin="round"/>
+    <!-- Text -->
+    <text x="64" y="31" class="kicker" fill="#ff9e64">POWER &amp; FEEDBACK</text>
+    <text x="64" y="51" class="title">数字电源与闭环控制</text>
+    <text x="20" y="79" class="desc">聚焦数字采样、PWM 调制、数字滤波器与功率级反馈环路设计。</text>
+    <!-- Pills -->
+    <rect x="20" y="92" width="72" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="56" y="105.5" text-anchor="middle" class="tag">TI C2000</text>
+    <rect x="100" y="92" width="78" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="139" y="105.5" text-anchor="middle" class="tag">PID / PWM</text>
+    <rect x="186" y="92" width="48" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="210" y="105.5" text-anchor="middle" class="tag">CCS</text>
+  </g>
+
+  <!-- Card 4: AI & Dev Tools (Bottom Right) -->
+  <g transform="translate(428, 140)">
+    <rect x="0.5" y="0.5" width="411" height="123" rx="14" fill="url(#bg-card)" stroke="#2f3549" stroke-width="1"/>
+    <rect x="18" y="0.5" width="72" height="2.5" rx="1.25" fill="url(#accent-green)"/>
+    <!-- Icon -->
+    <rect x="20" y="20" width="32" height="32" rx="8" fill="#9ece6a" fill-opacity="0.12" stroke="#9ece6a" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M29 32l4 4-4 4M36 40h6" fill="none" stroke="#9ece6a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Text -->
+    <text x="64" y="31" class="kicker" fill="#9ece6a">AI &amp; DEV TOOLS</text>
+    <text x="64" y="51" class="title">本地 AI 工作流与桌面工具</text>
+    <text x="20" y="79" class="desc">结合 Web 与桌面技术，打造趁手的工程辅助工具与知识管理系统。</text>
+    <!-- Pills -->
+    <rect x="20" y="92" width="60" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="50" y="105.5" text-anchor="middle" class="tag">Python</text>
+    <rect x="88" y="92" width="90" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="133" y="105.5" text-anchor="middle" class="tag">React / TS</text>
+    <rect x="186" y="92" width="72" height="20" rx="6" fill="#24283b" stroke="#363d59" stroke-width="1"/>
+    <text x="222" y="105.5" text-anchor="middle" class="tag">FastAPI</text>
+  </g>
+</svg>

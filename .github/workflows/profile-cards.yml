@@ -1,0 +1,116 @@
+name: Refresh official profile cards
+
+on:
+  schedule:
+    - cron: "37 2 * * *" # Daily at 10:37 Asia/Shanghai.
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/profile-cards.yml
+      - scripts/update_remote_cards.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Generate official stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true&show=prs_merged&bg_color=1a1b27&title_color=bb9af7&icon_color=ff9e64&text_color=c0caf5&disable_animations=true
+          path: assets/widgets/stats.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+      - name: Generate official language card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b27&title_color=bb9af7&text_color=c0caf5&disable_animations=true
+          path: assets/widgets/languages.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+      - name: Generate official streak card
+        uses: DenverCoder1/github-readme-streak-stats@v1
+        with:
+          options: user=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&border_radius=16&disable_animations=true
+          path: assets/widgets/streak.svg
+          token: ${{ github.token }}
+      - name: Generate official contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/widgets/snake.svg
+            assets/widgets/snake-dark.svg?palette=github-dark
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Generate official summary and rhythm cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: 8
+          THEME: tokyonight
+          ANIMATION: none
+          AUTO_PUSH: false
+      - name: Copy summary cards
+        run: |
+          cp profile-summary-card-output/tokyonight/0-profile-details.svg assets/widgets/profile-details.svg
+          cp profile-summary-card-output/tokyonight/1-repos-per-language.svg assets/widgets/repos-per-language.svg
+          cp profile-summary-card-output/tokyonight/2-most-commit-language.svg assets/widgets/most-commit-language.svg
+          cp profile-summary-card-output/tokyonight/4-productive-time.svg assets/widgets/productive-time.svg
+      - name: Generate official 3D calendar
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Copy light and dark calendars
+        run: |
+          cp profile-3d-contrib/profile-green.svg assets/widgets/contrib-3d-light.svg
+          cp profile-3d-contrib/profile-night-view.svg assets/widgets/contrib-3d-dark.svg
+      - name: Set up the official trophy runtime
+        uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Generate responsive official statistic trophies
+        env:
+          GITHUB_TOKEN1: ${{ github.token }}
+          PROFILE_USER: ${{ github.repository_owner }}
+        run: |
+          deno run --ext=ts --no-check --allow-net --allow-env --allow-read --allow-write - <<'TS'
+          import { Card } from "https://raw.githubusercontent.com/ryo-ma/github-profile-trophy/e3c89df995e92e67cdd4b2acaab9d974583dc1f7/src/card.ts";
+          import { COLORS } from "https://raw.githubusercontent.com/ryo-ma/github-profile-trophy/e3c89df995e92e67cdd4b2acaab9d974583dc1f7/src/theme.ts";
+          import { GithubApiService } from "https://raw.githubusercontent.com/ryo-ma/github-profile-trophy/e3c89df995e92e67cdd4b2acaab9d974583dc1f7/src/Services/GithubApiService.ts";
+          import { UserInfo } from "https://raw.githubusercontent.com/ryo-ma/github-profile-trophy/e3c89df995e92e67cdd4b2acaab9d974583dc1f7/src/user_info.ts";
+          const data = await new GithubApiService().requestUserAll(Deno.env.get("PROFILE_USER")!) as any;
+          if (typeof data?.contributionsCollection?.totalCommitContributions !== "number") throw Error("No public trophy data returned");
+          data.contributionsCollection.restrictedContributionsCount = 0;
+          const user = UserInfo.fromCombined(data);
+          for (const [columns, file] of [[4, "trophies.svg"], [2, "trophies-mobile.svg"]] as const) {
+            const card = new Card([], ["-?"], columns, 10, 115, 12, 12, false, true);
+            await Deno.writeTextFile(`assets/widgets/${file}`, card.render(user, COLORS.tokyonight));
+          }
+          TS
+      - name: Refresh official trend and quote endpoints
+        run: |
+          python scripts/update_remote_cards.py --check
+          python scripts/update_remote_cards.py
+      - name: Commit changed cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/widgets/*.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Refresh official profile cards"
+          git push

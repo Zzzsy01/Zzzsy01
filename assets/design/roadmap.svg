@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 268" width="840" height="268" role="img" aria-label="Engineering Roadmap">
+  <defs>
+    <linearGradient id="rm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1f2335"/>
+      <stop offset="100%" stop-color="#1a1b27"/>
+    </linearGradient>
+    <linearGradient id="rm-rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bb9af7"/>
+      <stop offset="50%" stop-color="#7aa2f7"/>
+      <stop offset="100%" stop-color="#ff9e64"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .phase-tag {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .phase-title {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      font-size: 15.5px;
+      font-weight: 700;
+      fill: #c0caf5;
+    }
+    .bullet {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+      font-size: 12.5px;
+      fill: #9aa5ce;
+    }
+    .foot {
+      font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 10.5px;
+      fill: #565f89;
+    }
+  </style>
+
+  <!-- Outer card -->
+  <rect x="0.5" y="0.5" width="839" height="267" rx="16" fill="url(#rm-bg)" stroke="#2f3549" stroke-width="1"/>
+
+  <!-- Top timeline rail -->
+  <line x1="48" y1="40" x2="792" y2="40" stroke="#292e42" stroke-width="2" stroke-linecap="round"/>
+  <line x1="48" y1="40" x2="565" y2="40" stroke="url(#rm-rail)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Node 1: NOW -->
+  <circle cx="48" cy="40" r="9" fill="#bb9af7" fill-opacity="0.18"/>
+  <circle cx="48" cy="40" r="4.5" fill="#bb9af7"/>
+  <rect x="66" y="29" width="96" height="22" rx="11" fill="#bb9af7" fill-opacity="0.14" stroke="#bb9af7" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="114" y="43.5" text-anchor="middle" class="phase-tag" fill="#bb9af7">NOW · 2026</text>
+
+  <!-- Node 2: NEXT -->
+  <circle cx="316" cy="40" r="9" fill="#7aa2f7" fill-opacity="0.18"/>
+  <circle cx="316" cy="40" r="4.5" fill="#7aa2f7"/>
+  <rect x="334" y="29" width="128" height="22" rx="11" fill="#7aa2f7" fill-opacity="0.14" stroke="#7aa2f7" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="398" y="43.5" text-anchor="middle" class="phase-tag" fill="#7aa2f7">NEXT · 2026–2027</text>
+
+  <!-- Node 3: HORIZON -->
+  <circle cx="584" cy="40" r="9" fill="#ff9e64" fill-opacity="0.18"/>
+  <circle cx="584" cy="40" r="4.5" fill="#ff9e64"/>
+  <rect x="602" y="29" width="112" height="22" rx="11" fill="#ff9e64" fill-opacity="0.14" stroke="#ff9e64" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="658" y="43.5" text-anchor="middle" class="phase-tag" fill="#ff9e64">HORIZON</text>
+
+  <!-- Phase 1 Card -->
+  <g transform="translate(24, 68)">
+    <rect x="0" y="0" width="252" height="156" rx="12" fill="#24283b" fill-opacity="0.55" stroke="#2f3549" stroke-width="1"/>
+    <text x="18" y="30" class="phase-title">仿真到真机闭环</text>
+    <circle cx="22" cy="57" r="2.5" fill="#bb9af7"/>
+    <text x="33" y="61" class="bullet">打通 SUPER 规划与真机联调</text>
+    <circle cx="22" cy="86" r="2.5" fill="#bb9af7"/>
+    <text x="33" y="90" class="bullet">完善 Gazebo 赛场仿真与回放</text>
+    <circle cx="22" cy="115" r="2.5" fill="#bb9af7"/>
+    <text x="33" y="119" class="bullet">沉淀 STM32 / C2000 控制基线</text>
+    <text x="18" y="143" class="foot">SIM -&gt; BENCH -&gt; CONTROLLED FLIGHT</text>
+  </g>
+
+  <!-- Phase 2 Card -->
+  <g transform="translate(294, 68)">
+    <rect x="0" y="0" width="252" height="156" rx="12" fill="#24283b" fill-opacity="0.55" stroke="#2f3549" stroke-width="1"/>
+    <text x="18" y="30" class="phase-title">感知融合与端侧智能</text>
+    <circle cx="22" cy="57" r="2.5" fill="#7aa2f7"/>
+    <text x="33" y="61" class="bullet">向 ROS 2 与多传感器融合演进</text>
+    <circle cx="22" cy="86" r="2.5" fill="#7aa2f7"/>
+    <text x="33" y="90" class="bullet">探索 ONNX / 边缘端侧模型部署</text>
+    <circle cx="22" cy="115" r="2.5" fill="#7aa2f7"/>
+    <text x="33" y="119" class="bullet">构建本地 AI 调试与知识工作流</text>
+    <text x="18" y="143" class="foot">ROS 2 / EDGE AI / DEV TOOLING</text>
+  </g>
+
+  <!-- Phase 3 Card -->
+  <g transform="translate(564, 68)">
+    <rect x="0" y="0" width="252" height="156" rx="12" fill="#24283b" fill-opacity="0.55" stroke="#2f3549" stroke-width="1"/>
+    <text x="18" y="30" class="phase-title">软硬一体智能系统</text>
+    <circle cx="22" cy="57" r="2.5" fill="#ff9e64"/>
+    <text x="33" y="61" class="bullet">自研开放硬件板卡与数字孪生</text>
+    <circle cx="22" cy="86" r="2.5" fill="#ff9e64"/>
+    <text x="33" y="90" class="bullet">可观测、可回放的机器人遥测台</text>
+    <circle cx="22" cy="115" r="2.5" fill="#ff9e64"/>
+    <text x="33" y="119" class="bullet">开源可复现的工程模板与工具</text>
+    <text x="18" y="143" class="foot">HARDWARE + INTELLIGENCE + OPEN</text>
+  </g>
+
+  <!-- Bottom subtle caption -->
+  <text x="420" y="250" text-anchor="middle" class="foot">BUILD  ·  MEASURE  ·  VERIFY  —  STEP BY STEP, EVIDENCE FIRST</text>
+</svg>

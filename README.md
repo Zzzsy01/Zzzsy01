@@ -177,7 +177,7 @@
 | `Merged` | [Zzzsy01/SUPER_DRONE #2](https://github.com/Zzzsy01/SUPER_DRONE/pull/2) | docs: add Codex project instructions |
 | `Merged` | [Zzzsy01/SUPER_DRONE #1](https://github.com/Zzzsy01/SUPER_DRONE/pull/1) | Fix mission planner trigger type build error |
 
-<sub>Updated 2026-12-10 · <a href="https://github.com/search?q=author%3AZzzsy01+is%3Apr+is%3Apublic&amp;type=pullrequests">View all public PRs ↗</a></sub>
+<sub>Updated 2026-12-11 · <a href="https://github.com/search?q=author%3AZzzsy01+is%3Apr+is%3Apublic&amp;type=pullrequests">View all public PRs ↗</a></sub>
 
 <!-- PR-WALL:END -->
 
@@ -187,17 +187,17 @@
 
 #### Recent Activity
 
-<p><img src="https://img.shields.io/badge/Public-10-bb9af7?style=flat-square&amp;labelColor=1a1b27" alt="Public: 10" /> <img src="https://img.shields.io/badge/Original-7-7aa2f7?style=flat-square&amp;labelColor=1a1b27" alt="Original: 7" /> <img src="https://img.shields.io/badge/Fork-3-ff9e64?style=flat-square&amp;labelColor=1a1b27" alt="Fork: 3" /> <a href="https://github.com/search?q=author%3AZzzsy01+is%3Apr+is%3Aopen+is%3Apublic&amp;type=pullrequests"><img src="https://img.shields.io/badge/Open_PRs-1-9ece6a?style=flat-square&amp;labelColor=1a1b27" alt="Open_PRs: 1" /></a></p>
+<p><img src="https://img.shields.io/badge/Public-11-bb9af7?style=flat-square&amp;labelColor=1a1b27" alt="Public: 11" /> <img src="https://img.shields.io/badge/Original-7-7aa2f7?style=flat-square&amp;labelColor=1a1b27" alt="Original: 7" /> <img src="https://img.shields.io/badge/Fork-4-ff9e64?style=flat-square&amp;labelColor=1a1b27" alt="Fork: 4" /> <a href="https://github.com/search?q=author%3AZzzsy01+is%3Apr+is%3Aopen+is%3Apublic&amp;type=pullrequests"><img src="https://img.shields.io/badge/Open_PRs-1-9ece6a?style=flat-square&amp;labelColor=1a1b27" alt="Open_PRs: 1" /></a></p>
 
 <ul>
 <li><code>2026-12-09</code> · <a href="https://github.com/Zzzsy01/MemeBridge-Android/releases/tag/v0.1.0-alpha.2">📦 发布 · v0.1.0-alpha.2</a> <sub>(Zzzsy01/MemeBridge-Android)</sub></li>
 <li><code>2026-12-09</code> · <a href="https://github.com/Zzzsy01/MemeBridge-Android/commit/fbcaff8063adb31755c4cd0b69748a56c5d4b084">🔧 推送到 main · Check coexistence before Gradle uninstalls test APKs</a> <sub>(Zzzsy01/MemeBridge-Android)</sub></li>
+<li><code>2026-12-09</code> · <a href="https://github.com/Zzzsy01/MemeBridge-Android/commit/851f44001266df34b5535e83cbaa7391bbc87838">🔧 推送到 main · Record image sources and keep the Android 13 tile fallback</a> <sub>(Zzzsy01/MemeBridge-Android)</sub></li>
 <li><code>2026-12-09</code> · <a href="https://github.com/Zzzsy01/MemeBridge/commit/fabc5c0c1d629fcb85e44a610d62224e35ee34f9">🔧 推送到 main · Publish Windows prereleases from verified CI artifacts</a> <sub>(Zzzsy01/MemeBridge)</sub></li>
 <li><code>2026-12-09</code> · <a href="https://github.com/Zzzsy01/MemeBridge-Android/commit/13100ba7f252ceae3c3eafcc530e5e0dda0475f3">🔧 推送到 main · Use list view layout parameters for IME thumbnails</a> <sub>(Zzzsy01/MemeBridge-Android)</sub></li>
-<li><code>2026-12-09</code> · <a href="https://github.com/Zzzsy01/MemeBridge-Android/releases/tag/v0.1.0-alpha.1">📦 发布 · v0.1.0-alpha.1</a> <sub>(Zzzsy01/MemeBridge-Android)</sub></li>
 </ul>
 
-<sub>Synced 2026-12-10 · <a href="https://github.com/search?q=author%3AZzzsy01+is%3Aissue+is%3Apublic&amp;type=issues">Issues ↗</a> · <a href="https://github.com/Zzzsy01?tab=repositories">All Repositories ↗</a></sub>
+<sub>Synced 2026-12-11 · <a href="https://github.com/search?q=author%3AZzzsy01+is%3Aissue+is%3Apublic&amp;type=issues">Issues ↗</a> · <a href="https://github.com/Zzzsy01?tab=repositories">All Repositories ↗</a></sub>
 
 <!-- PUBLIC-ACTIVITY:END -->
 
@@ -222,19 +222,19 @@
 <td width="50%" valign="top">
 <a href="https://github.com/anuraghazra/github-readme-stats"><strong>anuraghazra/github-readme-stats</strong></a><br/>
 <sub>:zap: Dynamically generated stats for your github readmes</sub><br/>
-<sub>JavaScript · ★ 79835 · MIT</sub>
+<sub>JavaScript · ★ 79840 · MIT</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/rahuldkjain/github-profile-readme-generator"><strong>rahuldkjain/github-profile-readme-generator</strong></a><br/>
 <sub>🚀 Generate GitHub profile README easily with the latest add-ons like visitors count, GitHub stats, etc usin...</sub><br/>
-<sub>TypeScript · ★ 24505 · Apache-2.0</sub>
+<sub>TypeScript · ★ 24506 · Apache-2.0</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/abhisheknaiidu/awesome-github-profile-readme"><strong>abhisheknaiidu/awesome-github-profile-readme</strong></a><br/>
 <sub>😎 A curated list of awesome GitHub Profile which updates in real time </sub><br/>
-<sub>Misc · ★ 31759 · CC0-1.0</sub>
+<sub>Misc · ★ 31761 · CC0-1.0</sub>
 </td>
 </tr>
 <tr>
